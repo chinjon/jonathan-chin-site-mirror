@@ -21,6 +21,12 @@ ul li {
   padding-left: 15px;
 }
 
+.site-head-wrapper {
+  display: flex;
+  flex-direction: row;
+  align-items: baseline;
+}
+
 .nav__list li {
   margin: 0 2px;
   list-style: none;

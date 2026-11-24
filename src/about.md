@@ -1,6 +1,5 @@
 ---
-title: 'jonathan chin'
-subtitle: 'about'
+title: 'about'
 layout: 'layouts/about.html'
 permalink: '/about/index.html'
 --- 
