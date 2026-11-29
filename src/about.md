@@ -14,7 +14,7 @@ portrait made by:
 
 - <a href="https://www.instagram.com/tibi.analog/" target="_blank" rel="noreferrer noopener">tibi</q> 
 - <a href="https://www.instagram.com/markcaintsleep/" target="_blank" rel="noreferrer noopener">mark portillo</a>
-- <a href="https://www.instagram.com/ukiyo.tookthese/" target="_blank" rel="noreferrer noopener">clay lewis</a> 
+- <a href="https://www.instagram.com/ukiyo.tookthese/" target="_blank" rel="noreferrer noopener">clay louis</a> 
 - <a href="https://www.instagram.com/dbatemaniv/" target="_blank" rel="noreferrer noopener">dupuy bateman</a> 
 
 ---
