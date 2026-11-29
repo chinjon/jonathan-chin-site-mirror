@@ -133,6 +133,15 @@ footer .site-footer__inner {
     padding: 5px;
   }
 
+  .nav__list {
+    padding-left: 0;
+  }
+
+  .site-head-wrapper {
+    flex-direction: column;
+    align-items: baseline;
+  }
+
   .book-list,
   .list-container {
     padding: 5px 3px;
