@@ -5,8 +5,8 @@ authorLast: 'larsen'
 rating: '4.0'
 isbn: '0141180250'
 published: '1929'
-read: '2026-11-10'
-start: '2026-11-14'
+read: '2026-11-14'
+start: '2026-11-10'
 pages: '122'
 genre: ['fiction']
 ---
