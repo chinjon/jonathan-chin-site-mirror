@@ -1,0 +1,194 @@
+html {
+  font-family: monospace;
+}
+
+body {
+  background-color: #ffffff;
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  height: 100vh;
+}
+
+ul li {
+  list-style: circle;
+}
+
+.nav__list {
+  display: flex;
+  flex-direction: row;
+  gap: 8px;
+  align-items: center;
+  padding-left: 5px;
+}
+
+.site-head-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: baseline;
+}
+
+.nav__list li {
+  margin: 0 2px;
+  list-style: none;
+}
+
+.hidden-item {
+  visibility: hidden;
+  max-height: 0;
+  height: 0;
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  height: auto;
+
+}
+
+#main-content {
+  padding: 10px;
+}
+
+.post-container,
+.book-post-container {
+  max-width: 600px;
+  width: 100%;
+}
+
+.blog-image {
+  width: auto;
+  height: auto;
+  max-width: 400px;
+}
+
+.blog-header {
+  display: flex;
+  flex-direction: row;
+  width: 100%;
+}
+
+.blog-header a.hidden-item {
+  max-width: 20%;
+  text-overflow: ellipsis;
+}
+
+.skip-link {
+  position: absolute;
+  left: -10000px;
+  top: auto;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+.book-post-container .book-cover-img {
+  max-width: 150px;
+  height: auto;
+  width: auto;
+}
+
+.project-post-info {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+footer {
+  width: 100%;
+  position: sticky;
+  bottom: 0;
+  background-color: #ffffff;
+  border-top: 0.5px solid #000000;
+  padding: 1px 0;
+  margin-top: auto;
+}
+
+.site-footer__inner .webring {
+  display: flex;
+  flex-direction: row;
+}
+
+footer .site-footer__inner {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  margin: auto;
+  width: auto;
+  align-items: center;
+  padding: 0 5px;
+}
+
+.container {
+  display: flex;
+  flex-flow: row wrap;
+  align-content: space-between;
+  height: auto;
+  gap: 4px;
+  width: 100%;
+}
+
+
+@media (max-width: 600px) {
+  #main-content {
+    padding: 5px;
+  }
+
+  .nav__list {
+    padding-left: 0;
+  }
+
+  .site-head-wrapper {
+    flex-direction: column;
+    align-items: baseline;
+  }
+
+  .book-list,
+  .list-container {
+    padding: 5px 3px;
+    font-size: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .book-list li,
+  .list-container li {
+    margin-bottom: 5px;
+  }
+
+  .book-list-item,
+  .list-container-item {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .book-list .reading-rating {
+    display: none;
+  }
+
+  .blog-image {
+    width: auto;
+    height: auto;
+    max-width: 95vw;
+  }
+
+  .blog-header {
+    flex-direction: column;
+  }
+
+  footer .site-footer__inner {
+    display: flex;
+    text-align: center;
+    padding: 0 3px;
+    font-size: 10px;
+    margin: auto;
+    width: auto;
+  }
+
+  .container {
+    display: flex;
+    flex-flow: column;
+    align-content: space-between;
+    height: 100%;
+  }
+}
