@@ -22,6 +22,13 @@ const { Content } = await render(book);
 <Layout title={book.data.title}>
   <article>
     <h1>{book.data.title}</h1>
+    <img class="book-cover-img" src=`https://ecx.images-amazon.com/images/P/${book.data.isbn}.01._SX600_SY1200_SCRM_.jpg` alt="book cover"/>
     <Content />
   </article>
 </Layout>
+
+<style>
+  .book-cover-img {
+    max-width: 200px;
+  }
+</style>
