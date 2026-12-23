@@ -1,5 +1,6 @@
 ---
 import { getCollection, render } from 'astro:content';
+import Layout from '../../layouts/Layout.astro';
 export const prerender = true;
 // 1. Generate a new path for every collection entry
 
@@ -18,5 +19,9 @@ const { book } = Astro.props;
 const { Content } = await render(book);
 
 ---
-<h1>{book.data.title}</h1>
-<Content />
+<Layout title={book.data.title}>
+  <article>
+    <h1>{book.data.title}</h1>
+    <Content />
+  </article>
+</Layout>
