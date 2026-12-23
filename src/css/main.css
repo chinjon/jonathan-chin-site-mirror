@@ -4,10 +4,9 @@ html {
 
 body {
   background-color: #ffffff;
-  display: flex;
-  flex-direction: column;
-  height: 100%;
-  min-height: 100vh;
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  height: 100vh;
 }
 
 ul li {
@@ -19,7 +18,13 @@ ul li {
   flex-direction: row;
   gap: 8px;
   align-items: center;
-  padding-left: 15px;
+  padding-left: 5px;
+}
+
+.site-head-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: baseline;
 }
 
 .nav__list li {
@@ -34,7 +39,10 @@ ul li {
 }
 
 main {
-  flex: 1 0 auto;
+  display: flex;
+  flex-direction: column;
+  height: auto;
+
 }
 
 #main-content {
@@ -92,6 +100,7 @@ footer {
   background-color: #ffffff;
   border-top: 0.5px solid #000000;
   padding: 1px 0;
+  margin-top: auto;
 }
 
 .site-footer__inner .webring {
@@ -109,9 +118,28 @@ footer .site-footer__inner {
   padding: 0 5px;
 }
 
+.container {
+  display: flex;
+  flex-flow: row wrap;
+  align-content: space-between;
+  height: auto;
+  gap: 4px;
+  width: 100%;
+}
+
+
 @media (max-width: 600px) {
   #main-content {
     padding: 5px;
+  }
+
+  .nav__list {
+    padding-left: 0;
+  }
+
+  .site-head-wrapper {
+    flex-direction: column;
+    align-items: baseline;
   }
 
   .book-list,
@@ -155,5 +183,12 @@ footer .site-footer__inner {
     font-size: 10px;
     margin: auto;
     width: auto;
+  }
+
+  .container {
+    display: flex;
+    flex-flow: column;
+    align-content: space-between;
+    height: 100%;
   }
 }

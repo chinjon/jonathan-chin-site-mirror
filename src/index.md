@@ -1,5 +1,4 @@
 ---
-title: 'jonathan chin'
 layout: 'layouts/home.html'
 ---
 

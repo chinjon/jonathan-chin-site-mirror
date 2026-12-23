@@ -18,6 +18,13 @@ const embedEverythingConfig = {
 export default function (eleventyConfig) {
   const isProduction = process.env.NODE_ENV === 'production';
 
+  eleventyConfig.addGlobalData(
+    "imageBaseUrl",
+    !isProduction
+      ? "pub-351ea3e3d9964891b6635b14dbc55933.r2.dev" // replace with your bucket's dev URL
+      : "imgs.jonathanchin.xyz"
+  );
+
   if (isProduction) {
     eleventyConfig.addTransform('htmlmin', function (content) {
       if ((this.page.outputPath || '').endsWith('.html')) {
@@ -39,7 +46,7 @@ export default function (eleventyConfig) {
 
   eleventyConfig.addPassthroughCopy({ "./src/img/favicon/": "/" });
 
-  eleventyConfig.addPlugin(eleventyImageTransformPlugin);
+  // eleventyConfig.addPlugin(eleventyImageTransformPlugin);
   eleventyConfig.addPlugin(embedEverything, embedEverythingConfig);
 
   // Returns a collection of blog posts in reverse date order
