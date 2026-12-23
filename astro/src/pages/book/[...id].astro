@@ -1,29 +1,57 @@
 ---
-import { getCollection, render } from 'astro:content';
-import Layout from '../../layouts/Layout.astro';
+import { getCollection, render } from "astro:content";
+import Layout from "../../layouts/Layout.astro";
 export const prerender = true;
 // 1. Generate a new path for every collection entry
 
 export async function getStaticPaths() {
-  const books = await getCollection('book');
-  console.log('GENERATED IDS:', books.map((b) => b.id));
-  return books.map(book => ({
+  const books = await getCollection("book");
+  return books.map((book) => ({
     params: { id: book.id },
     props: { book },
   }));
 }
 // 2. For your template, you can get the entry directly from the prop
-console.log('PARAMS:', Astro.params);
-console.log('PROPS:', Astro.props);
 const { book } = Astro.props;
 const { Content } = await render(book);
-
 ---
+
 <Layout title={book.data.title}>
   <article>
-    <h1>{book.data.title}</h1>
-    <img class="book-cover-img" src=`https://ecx.images-amazon.com/images/P/${book.data.isbn}.01._SX600_SY1200_SCRM_.jpg` alt="book cover"/>
+    <div>
+      <h1>
+        "{book.data.title}" - {book.data.authorFirst} {book.data.authorLast}
+      </h1>
+      <div>
+        <p>read: {book.data.read}</p>
+        <p>rating: {book.data.rating}</p>
+      </div>
+      <img
+        class="book-cover-img"
+        src=`https://ecx.images-amazon.com/images/P/${book.data.isbn}.01._SX600_SY1200_SCRM_.jpg`
+        alt="book cover"
+      />
+    </div>
+
     <Content />
+
+    <div>
+      <ul>
+        <li>published: {book.data.published}</li>
+        <li>
+          isbn:
+          <a
+            href=`https://www.librarything.com/search.php?search=${book.data.isbn}``
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            {book.data.isbn}
+          </a>
+        </li>
+        <li>pages: {book.data.pages}</li>
+        <li>genres: {book.data.genre.join(", ")}</li>
+      </ul>
+    </div>
   </article>
 </Layout>
 
