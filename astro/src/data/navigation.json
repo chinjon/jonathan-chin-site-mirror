@@ -7,6 +7,10 @@
     {
       "title": "about",
       "url": "/about"
+    },
+    {
+      "title": "books",
+      "url": "/books"
     }
   ]
 }

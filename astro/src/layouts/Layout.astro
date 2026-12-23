@@ -1,5 +1,7 @@
 ---
 import '../styles/main.css';
+import Navigation  from '../components/Navigation.astro';
+import {navLinks} from './../data/navigation.json'
 ---
 
 <!doctype html>
@@ -13,6 +15,7 @@ import '../styles/main.css';
 		<title>jonathan chin</title>
 	</head>
 	<body>
+		<Navigation navLinks={navLinks}></Navigation>
 		<slot />
 	</body>
 </html>
