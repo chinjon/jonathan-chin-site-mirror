@@ -5,5 +5,5 @@ import { defineConfig } from 'astro/config';
 export default defineConfig({
   site: "https://jonathanchin.xyz",
   base: "/",
-  trailingSlash: "always",
+  trailingSlash: "never",
 });
