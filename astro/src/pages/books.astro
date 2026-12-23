@@ -11,7 +11,7 @@ const books = await getCollection('book')
 	<h1>jonathan chin</h1>
   <article>
 	 {books.map(book => (
-    <li><a href={`/book/${book.id}`}>{book.data.title}</a></li>
+    <li><a href={`/book/${book.id}`}>[{book.data.read}] "{book.data.title}" - {book.data.authorLast},{book.data.authorFirst}</a></li>
   ))}
   </article>
 
