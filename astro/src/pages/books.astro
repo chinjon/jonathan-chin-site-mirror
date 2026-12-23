@@ -1,5 +1,4 @@
 ---
-import Welcome from '../components/Welcome.astro';
 import Layout from '../layouts/Layout.astro';
 
 import {getCollection} from 'astro:content';
@@ -10,7 +9,10 @@ const books = await getCollection('book')
 
 <Layout>
 	<h1>jonathan chin</h1>
+  <article>
 	 {books.map(book => (
     <li><a href={`/book/${book.id}`}>{book.data.title}</a></li>
   ))}
+  </article>
+
 </Layout>
