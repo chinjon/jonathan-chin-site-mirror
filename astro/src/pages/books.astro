@@ -3,6 +3,9 @@ import Layout from '../layouts/Layout.astro';
 
 import {getCollection} from 'astro:content';
 const books = await getCollection('book')
+const sortedBooks = books.sort(
+  (a, b) => new Date(b.data.read).valueOf() - new Date(a.data.read).valueOf()
+);
 // Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
 // Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
 ---
@@ -10,8 +13,8 @@ const books = await getCollection('book')
 <Layout>
 	<h1>jonathan chin</h1>
   <article>
-	 {books.map(book => (
-    <li><a href={`/book/${book.id}`}>[{book.data.read}] "{book.data.title}" - {book.data.authorLast},{book.data.authorFirst}</a></li>
+	 {sortedBooks.map(book => (
+    <li>[{book.data.read}] <a href={`/book/${book.id}`}>"{book.data.title}" - {book.data.authorLast},{book.data.authorFirst}</a></li>
   ))}
   </article>
 
